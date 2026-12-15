@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 func colorApproxEq(a, b sg.Color, eps float64) bool {

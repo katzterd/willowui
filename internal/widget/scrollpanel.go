@@ -1,8 +1,8 @@
 package widget
 
 import (
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // ScrollPanel is a Panel with built-in scrolling. Content that exceeds the

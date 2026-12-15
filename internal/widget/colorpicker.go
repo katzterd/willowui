@@ -7,11 +7,11 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/devthicket/willowui/internal/colorutil"
-	"github.com/devthicket/willowui/internal/core"
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/render"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/colorutil"
+	"github.com/katzterd/willowui/internal/core"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/render"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // ColorMode selects which input mode the picker popup displays.

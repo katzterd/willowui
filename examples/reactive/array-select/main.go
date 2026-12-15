@@ -11,8 +11,8 @@ package main
 import (
 	"fmt"
 
-	ui "github.com/devthicket/willowui"
 	"github.com/katzterd/willow"
+	ui "github.com/katzterd/willowui"
 )
 
 const (

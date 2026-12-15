@@ -12,10 +12,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
-	"github.com/devthicket/willowui/internal/theme"
-	"github.com/devthicket/willowui/internal/widget"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/theme"
+	"github.com/katzterd/willowui/internal/widget"
 )
 
 // FactoryContext provides resources needed by component factories.
@@ -883,7 +883,7 @@ var factories = map[string]componentFactory{
 		ns.SetUserData(ns)
 		return &ns.Component, nil
 	},
-"ScrollPanel": func(name string, _ []IRAttribute, _ *FactoryContext) (*widget.Component, error) {
+	"ScrollPanel": func(name string, _ []IRAttribute, _ *FactoryContext) (*widget.Component, error) {
 		sp := widget.NewScrollPanel(name)
 		sp.SetUserData(sp)
 		return &sp.Component, nil
@@ -1911,7 +1911,7 @@ var attrSetters = map[string]map[string]componentSetter{
 			}
 		},
 	}),
-"ScrollPanel": mergeSetters(commonSetters, map[string]componentSetter{
+	"ScrollPanel": mergeSetters(commonSetters, map[string]componentSetter{
 		"size": setterSize,
 		"background": func(c *widget.Component, val any) {
 			col := parseColor(fmt.Sprint(val))

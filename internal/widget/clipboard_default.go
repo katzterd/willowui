@@ -2,7 +2,7 @@
 
 package widget
 
-import "github.com/devthicket/willowui/internal/core"
+import "github.com/katzterd/willowui/internal/core"
 
 func clipboardRead() (string, error) {
 	return core.ClipboardRead()

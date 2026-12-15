@@ -4,7 +4,7 @@ import (
 	"math"
 	"strconv"
 
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // MeterBar displays a horizontal bar that fills according to a value range.

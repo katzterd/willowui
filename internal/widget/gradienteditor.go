@@ -1,8 +1,8 @@
 package widget
 
 import (
-	"github.com/devthicket/willowui/internal/render"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/render"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // GradientMode and Gradient are re-exported from render for widget-layer use.

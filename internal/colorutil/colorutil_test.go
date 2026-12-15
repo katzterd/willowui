@@ -4,8 +4,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/devthicket/willowui/internal/render"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/render"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 func approxEq(a, b, eps float64) bool {

@@ -1,8 +1,8 @@
 package widget
 
 import (
-	"github.com/devthicket/willowui/internal/render"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/render"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // newRoundedRect creates a standalone polygon node with a rounded-rect shape.

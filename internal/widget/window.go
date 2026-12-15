@@ -1,9 +1,9 @@
 package widget
 
 import (
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/render"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/render"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // Window is a draggable, closeable, optionally resizable container with a

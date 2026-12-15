@@ -4,9 +4,9 @@ import (
 	"testing"
 
 	"github.com/atotto/clipboard"
-	ui "github.com/devthicket/willowui"
-	"github.com/devthicket/willowui/internal/widget"
 	"github.com/katzterd/willow"
+	ui "github.com/katzterd/willowui"
+	"github.com/katzterd/willowui/internal/widget"
 )
 
 // ---------------------------------------------------------------------------

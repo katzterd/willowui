@@ -1,6 +1,6 @@
 package widget
 
-import "github.com/devthicket/willowui/internal/sg"
+import "github.com/katzterd/willowui/internal/sg"
 
 // ContextMenu is a list of items that can be shown at an arbitrary position,
 // typically on right-click. Attach it to a Component via SetContextMenu.

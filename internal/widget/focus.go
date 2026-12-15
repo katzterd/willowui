@@ -3,7 +3,7 @@ package widget
 import (
 	"math"
 
-	"github.com/devthicket/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/engine"
 )
 
 // ---------------------------------------------------------------------------

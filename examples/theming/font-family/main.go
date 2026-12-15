@@ -15,8 +15,8 @@ import (
 	"path/filepath"
 	"runtime"
 
-	ui "github.com/devthicket/willowui"
 	"github.com/katzterd/willow"
+	ui "github.com/katzterd/willowui"
 )
 
 func loadLatoBundle() []byte {

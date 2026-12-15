@@ -7,8 +7,8 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/devthicket/willowui/internal/sg"
-	"github.com/devthicket/willowui/internal/widget"
+	"github.com/katzterd/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/widget"
 )
 
 // ExprNode is the interface for all expression AST nodes.

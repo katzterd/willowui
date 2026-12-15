@@ -1,7 +1,7 @@
 package widget
 
 import (
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/sg"
 	"github.com/tanema/gween"
 	"github.com/tanema/gween/ease"
 )

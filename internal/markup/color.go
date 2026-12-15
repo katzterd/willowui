@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // ParseColor parses a color string in any supported format:

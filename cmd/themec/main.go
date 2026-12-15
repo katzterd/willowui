@@ -21,7 +21,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/devthicket/willowui/internal/theme"
+	"github.com/katzterd/willowui/internal/theme"
 )
 
 func main() {

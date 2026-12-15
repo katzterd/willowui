@@ -3,10 +3,10 @@ package widget
 import (
 	"time"
 
-	"github.com/devthicket/willowui/internal/core"
-	"github.com/devthicket/willowui/internal/render"
-	"github.com/devthicket/willowui/internal/sg"
-	"github.com/devthicket/willowui/internal/theme"
+	"github.com/katzterd/willowui/internal/core"
+	"github.com/katzterd/willowui/internal/render"
+	"github.com/katzterd/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/theme"
 )
 
 // toastOverlayZIndex sits above menu popups (500_000) but below tooltips (1_000_000).
@@ -659,4 +659,3 @@ func (m *ToastManager) buildEntry(message string, variant Variant, cfg *toastCon
 
 	return entry
 }
-

@@ -4,7 +4,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/devthicket/willowui/internal/binutil"
+	"github.com/katzterd/willowui/internal/binutil"
 )
 
 // Binary format constants for .xmlui files.

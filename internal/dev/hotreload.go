@@ -11,9 +11,9 @@ import (
 	"time"
 
 	"github.com/fsnotify/fsnotify"
-	"github.com/devthicket/willowui/internal/template"
-	"github.com/devthicket/willowui/internal/theme"
-	"github.com/devthicket/willowui/internal/widget"
+	"github.com/katzterd/willowui/internal/template"
+	"github.com/katzterd/willowui/internal/theme"
+	"github.com/katzterd/willowui/internal/widget"
 )
 
 // HotReloader watches XML template and JSON theme files, live-reloading

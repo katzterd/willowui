@@ -7,8 +7,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // ---------------------------------------------------------------------------
@@ -27,7 +27,7 @@ type TableColumn struct {
 type SortDir int
 
 const (
-	SortDirAsc  SortDir = iota
+	SortDirAsc SortDir = iota
 	SortDirDesc
 )
 

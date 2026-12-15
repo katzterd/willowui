@@ -5,8 +5,8 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // ---------------------------------------------------------------------------

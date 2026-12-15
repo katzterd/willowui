@@ -1,8 +1,8 @@
 package widget
 
 import (
-	"github.com/devthicket/willowui/internal/core"
-	"github.com/devthicket/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/core"
+	"github.com/katzterd/willowui/internal/engine"
 )
 
 // DefaultInputManager is the package-level InputManager singleton.

@@ -1,8 +1,8 @@
 package widget
 
 import (
-	"github.com/devthicket/willowui/internal/core"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/core"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // activeScene is a package-level alias pointing at the core ActiveScene var.

@@ -1,6 +1,6 @@
 package widget
 
-import "github.com/devthicket/willowui/internal/reactive"
+import "github.com/katzterd/willowui/internal/reactive"
 
 // Type aliases — re-export internal types as willowui types.
 type Ref[T comparable] = reactive.Ref[T]

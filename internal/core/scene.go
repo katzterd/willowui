@@ -1,8 +1,8 @@
 package core
 
 import (
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // ActiveScene holds the current scene for input injection support.

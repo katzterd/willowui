@@ -1,6 +1,6 @@
 package widget
 
-import "github.com/devthicket/willowui/internal/sg"
+import "github.com/katzterd/willowui/internal/sg"
 
 // rowEntry stores the left and right components of a two-column row.
 // When span is true, left holds a child that fills the full available width

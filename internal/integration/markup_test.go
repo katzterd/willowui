@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	ui "github.com/devthicket/willowui"
 	"github.com/katzterd/willow"
+	ui "github.com/katzterd/willowui"
 )
 
 var defaultHeadingScale = [3]float64{2.0, 1.5, 1.2}

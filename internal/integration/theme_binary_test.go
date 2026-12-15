@@ -8,8 +8,8 @@ import (
 	"os"
 	"testing"
 
-	ui "github.com/devthicket/willowui"
-	interntheme "github.com/devthicket/willowui/internal/theme"
+	ui "github.com/katzterd/willowui"
+	interntheme "github.com/katzterd/willowui/internal/theme"
 )
 
 // ---------------------------------------------------------------------------

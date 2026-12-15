@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	ui "github.com/devthicket/willowui"
+	ui "github.com/katzterd/willowui"
 )
 
 // ---------------------------------------------------------------------------

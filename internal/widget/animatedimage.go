@@ -6,8 +6,8 @@ import (
 	"image/gif"
 	"math"
 
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // AnimPlayMode controls how an AnimatedImage loops.

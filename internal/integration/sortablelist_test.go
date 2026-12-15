@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"testing"
 
-	ui "github.com/devthicket/willowui"
+	ui "github.com/katzterd/willowui"
 )
 
 // ---------------------------------------------------------------------------

@@ -4,9 +4,9 @@ import (
 	"math"
 	"testing"
 
-	ui "github.com/devthicket/willowui"
-	"github.com/devthicket/willowui/internal/widget"
 	"github.com/katzterd/willow"
+	ui "github.com/katzterd/willowui"
+	"github.com/katzterd/willowui/internal/widget"
 )
 
 // testNineSlice creates a NineSlice with a 48x48 region and 8px insets.

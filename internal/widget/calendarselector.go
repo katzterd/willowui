@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // CalendarSelector is a month-grid date picker with prev/next month navigation.

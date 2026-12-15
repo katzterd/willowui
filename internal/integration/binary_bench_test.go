@@ -3,7 +3,7 @@ package integration
 import (
 	"testing"
 
-	ui "github.com/devthicket/willowui"
+	ui "github.com/katzterd/willowui"
 )
 
 // complexXML is a realistic, deeply nested template with bindings, events,

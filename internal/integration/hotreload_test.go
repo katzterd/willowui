@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	ui "github.com/devthicket/willowui"
-	"github.com/devthicket/willowui/internal/template"
+	ui "github.com/katzterd/willowui"
+	"github.com/katzterd/willowui/internal/template"
 )
 
 func TestHotReloader_Reload(t *testing.T) {
@@ -553,4 +553,3 @@ func TestHotReloader_WatcherThemeFile(t *testing.T) {
 	}
 	t.Fatal("watcher did not reload theme after write within timeout")
 }
-

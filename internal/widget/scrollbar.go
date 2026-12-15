@@ -1,6 +1,6 @@
 package widget
 
-import "github.com/devthicket/willowui/internal/sg"
+import "github.com/katzterd/willowui/internal/sg"
 
 // ScrollBar is a scrollbar with a draggable thumb whose size reflects
 // the visible portion relative to total content.

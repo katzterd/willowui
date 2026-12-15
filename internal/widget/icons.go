@@ -7,7 +7,7 @@ import (
 	"image/png"
 	"sync"
 
-	"github.com/devthicket/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/engine"
 )
 
 // ---------------------------------------------------------------------------

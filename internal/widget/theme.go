@@ -1,9 +1,9 @@
 package widget
 
 import (
-	"github.com/devthicket/willowui/internal/core"
-	"github.com/devthicket/willowui/internal/render"
-	"github.com/devthicket/willowui/internal/theme"
+	"github.com/katzterd/willowui/internal/core"
+	"github.com/katzterd/willowui/internal/render"
+	"github.com/katzterd/willowui/internal/theme"
 )
 
 // ---------------------------------------------------------------------------
@@ -159,7 +159,6 @@ type FloatProperty = theme.FloatProperty
 
 // NewColorPropStates creates a ColorProperty from per-state colors.
 var NewColorPropStates = theme.NewColorPropStates
-
 
 // ---------------------------------------------------------------------------
 // Generic Config type (re-exported from internal/theme)

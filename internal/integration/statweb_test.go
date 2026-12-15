@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	ui "github.com/devthicket/willowui"
+	ui "github.com/katzterd/willowui"
 )
 
 func newTestStatWeb(t *testing.T) *ui.StatWeb {

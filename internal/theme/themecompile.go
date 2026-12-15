@@ -16,11 +16,11 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/devthicket/willowui/internal/core"
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/markup"
-	"github.com/devthicket/willowui/internal/render"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/core"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/markup"
+	"github.com/katzterd/willowui/internal/render"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // ---------------------------------------------------------------------------
@@ -700,19 +700,19 @@ var componentPropertyMaps = map[string]map[string]propInfo{
 		"listeningText":            {"ListeningText", propStr},
 	},
 	"maskedInput": {
-		"backgroundColor":     {"Background", propBackground},
-		"textColor":           {"TextColor", propColor},
-		"cursorColor":         {"CursorColor", propColor},
-		"selectionColor":      {"SelectionColor", propColor},
-		"borderColor":         {"Border", propColor},
-		"borderWidth":         {"BorderWidth", propFloat},
-		"cornerRadius":        {"CornerRadius", propFloat},
-		"placeholderAlpha":    {"PlaceholderAlpha", propFloat},
-		"padding":             {"Padding", propPadding},
-		"literalColor":        {"LiteralColor", propColor},
+		"backgroundColor":      {"Background", propBackground},
+		"textColor":            {"TextColor", propColor},
+		"cursorColor":          {"CursorColor", propColor},
+		"selectionColor":       {"SelectionColor", propColor},
+		"borderColor":          {"Border", propColor},
+		"borderWidth":          {"BorderWidth", propFloat},
+		"cornerRadius":         {"CornerRadius", propFloat},
+		"placeholderAlpha":     {"PlaceholderAlpha", propFloat},
+		"padding":              {"Padding", propPadding},
+		"literalColor":         {"LiteralColor", propColor},
 		"maskPlaceholderColor": {"MaskPlaceholderColor", propColor},
-		"focusColor":          {"FocusColor", propColor},
-		"focusRingWidth":      {"FocusRingWidth", propFloat},
+		"focusColor":           {"FocusColor", propColor},
+		"focusRingWidth":       {"FocusRingWidth", propFloat},
 	},
 	"menuBar": {
 		"backgroundColor":      {"Background", propBackground},
@@ -751,26 +751,26 @@ var componentPropertyMaps = map[string]map[string]propInfo{
 		"focusRingWidth":   {"FocusRingWidth", propFloat},
 	},
 	"sortableTreeList": {
-		"backgroundColor":      {"Background", propBackground},
-		"borderColor":          {"BorderColor", propColor},
-		"borderWidth":          {"BorderWidth", propFloat},
-		"rowBackgroundColor":   {"RowBackground", propBackground},
-		"rowHoverBgColor":      {"RowHoverBg", propBackground},
-		"rowSelectedBgColor":   {"RowSelectedBg", propBackground},
-		"rowHeight":            {"RowHeight", propFloat},
-		"rowPadding":           {"RowPadding", propPadding},
-		"indentWidth":          {"IndentWidth", propFloat},
-		"labelColor":           {"LabelColor", propColor},
-		"iconSize":             {"IconSize", propFloat},
-		"iconGap":              {"IconGap", propFloat},
-		"chevronColor":         {"ChevronColor", propColor},
-		"chevronSize":          {"ChevronSize", propFloat},
-		"dropLineColor":        {"DropLineColor", propColor},
-		"dropLineWidth":        {"DropLineWidth", propFloat},
-		"dropTargetBgColor":    {"DropTargetBg", propBackground},
+		"backgroundColor":       {"Background", propBackground},
+		"borderColor":           {"BorderColor", propColor},
+		"borderWidth":           {"BorderWidth", propFloat},
+		"rowBackgroundColor":    {"RowBackground", propBackground},
+		"rowHoverBgColor":       {"RowHoverBg", propBackground},
+		"rowSelectedBgColor":    {"RowSelectedBg", propBackground},
+		"rowHeight":             {"RowHeight", propFloat},
+		"rowPadding":            {"RowPadding", propPadding},
+		"indentWidth":           {"IndentWidth", propFloat},
+		"labelColor":            {"LabelColor", propColor},
+		"iconSize":              {"IconSize", propFloat},
+		"iconGap":               {"IconGap", propFloat},
+		"chevronColor":          {"ChevronColor", propColor},
+		"chevronSize":           {"ChevronSize", propFloat},
+		"dropLineColor":         {"DropLineColor", propColor},
+		"dropLineWidth":         {"DropLineWidth", propFloat},
+		"dropTargetBgColor":     {"DropTargetBg", propBackground},
 		"dropTargetBorderColor": {"DropTargetBorderColor", propColor},
-		"focusColor":           {"FocusColor", propColor},
-		"focusRingWidth":       {"FocusRingWidth", propFloat},
+		"focusColor":            {"FocusColor", propColor},
+		"focusRingWidth":        {"FocusRingWidth", propFloat},
 	},
 	"tag": {
 		"backgroundColor":         {"Background", propBackground},
@@ -1218,7 +1218,7 @@ func themeHasComponent(t *Theme, name string) bool {
 	case "tileList":
 		return t.TileList.Primary.Background[core.StateDefault].Type != core.BgNone ||
 			t.TileList.Primary.ItemBackground[core.StateDefault].Type != core.BgNone
-case "richText":
+	case "richText":
 		return t.RichText.Primary.TextColor[core.StateDefault] != zero
 	case "optionRotator":
 		return t.OptionRotator.Primary.TextColor[core.StateDefault] != zero

@@ -4,8 +4,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/devthicket/willowui/internal/widget"
 	"github.com/katzterd/willow"
+	"github.com/katzterd/willowui/internal/widget"
 )
 
 func TestRoundedRectPoints_ZeroRadius(t *testing.T) {

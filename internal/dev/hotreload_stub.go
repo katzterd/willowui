@@ -3,8 +3,8 @@
 package dev
 
 import (
-	"github.com/devthicket/willowui/internal/template"
-	"github.com/devthicket/willowui/internal/widget"
+	"github.com/katzterd/willowui/internal/template"
+	"github.com/katzterd/willowui/internal/widget"
 )
 
 // HotReloader is a no-op stub when the hotreload build tag is absent.

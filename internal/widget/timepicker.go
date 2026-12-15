@@ -3,7 +3,7 @@ package widget
 import (
 	"fmt"
 
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // TimeValue represents a time-of-day as hour (0-23), minute, and second.

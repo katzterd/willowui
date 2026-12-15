@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/hajimehoshi/ebiten/v2"
-	ui "github.com/devthicket/willowui"
+	ui "github.com/katzterd/willowui"
 )
 
 func TestKeybindInputNewIsUnset(t *testing.T) {

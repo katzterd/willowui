@@ -3,8 +3,8 @@ package render
 import (
 	"math"
 
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // RoundedRectPoints generates the outline of a rounded rectangle as a closed

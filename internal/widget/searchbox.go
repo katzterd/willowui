@@ -3,8 +3,8 @@ package widget
 import (
 	"time"
 
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // defaultSearchIcon returns the search magnifier glyph from the default spritesheet.

@@ -3,10 +3,10 @@ package theme
 import (
 	"math"
 
-	"github.com/devthicket/willowui/internal/core"
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/render"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/core"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/render"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // ---------------------------------------------------------------------------
@@ -884,19 +884,19 @@ type PopoverGroup struct {
 
 // TreeTableGroup defines the visual properties for TreeTable components.
 type TreeTableGroup struct {
-	Background     BackgroundProperty
-	Border         ColorProperty
-	BorderWidth    float64
-	HeaderBg       BackgroundProperty
-	HeaderText     ColorProperty
-	RowBg          BackgroundProperty
-	RowAltBg       BackgroundProperty
-	RowSelectedBg  ColorProperty
-	CellText       ColorProperty
-	ChevronColor   ColorProperty
-	DividerColor   ColorProperty
-	SortIndicator  ColorProperty
-	CornerRadius   float64
+	Background    BackgroundProperty
+	Border        ColorProperty
+	BorderWidth   float64
+	HeaderBg      BackgroundProperty
+	HeaderText    ColorProperty
+	RowBg         BackgroundProperty
+	RowAltBg      BackgroundProperty
+	RowSelectedBg ColorProperty
+	CellText      ColorProperty
+	ChevronColor  ColorProperty
+	DividerColor  ColorProperty
+	SortIndicator ColorProperty
+	CornerRadius  float64
 }
 
 // DataTableGroup defines the visual properties for DataTable components.

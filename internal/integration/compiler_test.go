@@ -3,8 +3,8 @@ package integration
 import (
 	"testing"
 
-	ui "github.com/devthicket/willowui"
-	"github.com/devthicket/willowui/internal/template"
+	ui "github.com/katzterd/willowui"
+	"github.com/katzterd/willowui/internal/template"
 )
 
 // testDataProvider implements DataProvider for testing.
@@ -28,9 +28,9 @@ type xmlTestController struct {
 	created  bool
 }
 
-func (c *xmlTestController) OnCreate(s *ui.Screen)  { c.created = true }
-func (c *xmlTestController) OnUpdate(dt float64)    {}
-func (c *xmlTestController) OnDestroy()             {}
+func (c *xmlTestController) OnCreate(s *ui.Screen) { c.created = true }
+func (c *xmlTestController) OnUpdate(dt float64)   {}
+func (c *xmlTestController) OnDestroy()            {}
 func (c *xmlTestController) LookupRef(path string) any {
 	return c.provider.LookupRef(path)
 }

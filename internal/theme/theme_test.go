@@ -4,8 +4,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/devthicket/willowui/internal/core"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/core"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // ---------------------------------------------------------------------------

@@ -3,10 +3,10 @@ package widget
 import (
 	"fmt"
 
-	"github.com/devthicket/willowui/internal/core"
-	"github.com/devthicket/willowui/internal/render"
-	"github.com/devthicket/willowui/internal/sg"
-	"github.com/devthicket/willowui/internal/theme"
+	"github.com/katzterd/willowui/internal/core"
+	"github.com/katzterd/willowui/internal/render"
+	"github.com/katzterd/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/theme"
 )
 
 // Badge is a small pill or dot overlay that displays a count, label, or

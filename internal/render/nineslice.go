@@ -1,6 +1,6 @@
 package render
 
-import "github.com/devthicket/willowui/internal/sg"
+import "github.com/katzterd/willowui/internal/sg"
 
 // NineSliceNodes holds the 9 sprite nodes that make up a nine-slice background.
 // The naming convention follows CSS-style corners and edges:

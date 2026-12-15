@@ -3,9 +3,9 @@ package integration
 import (
 	"testing"
 
-	ui "github.com/devthicket/willowui"
 	"github.com/hajimehoshi/ebiten/v2"
 	"github.com/katzterd/willow"
+	ui "github.com/katzterd/willowui"
 )
 
 // --- NewButton ---

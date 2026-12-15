@@ -3,8 +3,8 @@ package integration
 import (
 	"log"
 
-	"github.com/devthicket/willowui/internal/reactive"
 	"github.com/katzterd/willow"
+	"github.com/katzterd/willowui/internal/reactive"
 	"golang.org/x/image/font/gofont/goregular"
 )
 

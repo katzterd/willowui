@@ -1,6 +1,6 @@
 package widget
 
-import "github.com/devthicket/willowui/internal/sg"
+import "github.com/katzterd/willowui/internal/sg"
 
 // fontScaleStyled returns the scale factor to apply to a text node so that the
 // native atlas font renders at the requested displaySize.

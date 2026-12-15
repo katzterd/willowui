@@ -3,7 +3,7 @@ package integration
 import (
 	"testing"
 
-	ui "github.com/devthicket/willowui"
+	ui "github.com/katzterd/willowui"
 )
 
 func makeBox(name string, w, h float64) *ui.Component {

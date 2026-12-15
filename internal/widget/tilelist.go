@@ -3,8 +3,8 @@ package widget
 import (
 	"math"
 
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // TileList is a grid-layout variant of List. Items are arranged in rows and

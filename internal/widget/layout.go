@@ -1,6 +1,6 @@
 package widget
 
-import "github.com/devthicket/willowui/internal/core"
+import "github.com/katzterd/willowui/internal/core"
 
 // LayoutMode controls how a Component arranges its children.
 type LayoutMode = core.LayoutMode

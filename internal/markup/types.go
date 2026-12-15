@@ -1,6 +1,6 @@
 package markup
 
-import "github.com/devthicket/willowui/internal/sg"
+import "github.com/katzterd/willowui/internal/sg"
 
 // Outline defines a text stroke rendered behind the fill.
 type Outline struct {

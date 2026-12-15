@@ -3,8 +3,8 @@ package integration
 import (
 	"testing"
 
-	ui "github.com/devthicket/willowui"
-	"github.com/devthicket/willowui/internal/template"
+	ui "github.com/katzterd/willowui"
+	"github.com/katzterd/willowui/internal/template"
 )
 
 func TestCompileXML_SimpleLabel(t *testing.T) {

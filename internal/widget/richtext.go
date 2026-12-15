@@ -7,8 +7,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // RichText renders multi-span styled text into a single offscreen image.

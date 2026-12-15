@@ -1,6 +1,6 @@
 package widget
 
-import "github.com/devthicket/willowui/internal/markup"
+import "github.com/katzterd/willowui/internal/markup"
 
 // TextSpan represents a styled segment of text within a RichText component.
 // Fields left at their zero values inherit from the parent RichText.

@@ -1,6 +1,6 @@
 package widget
 
-import "github.com/devthicket/willowui/internal/sg"
+import "github.com/katzterd/willowui/internal/sg"
 
 // Controller is implemented by per-screen state owners that build UI,
 // run per-frame logic, and clean up resources.

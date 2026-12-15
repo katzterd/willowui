@@ -5,8 +5,8 @@ import (
 	"math"
 	"strconv"
 
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
 )
 
 // NumberStepper is a numeric input that pairs a text field with decrement and

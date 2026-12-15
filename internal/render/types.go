@@ -1,6 +1,6 @@
 package render
 
-import "github.com/devthicket/willowui/internal/sg"
+import "github.com/katzterd/willowui/internal/sg"
 
 // Insets represents spacing on four sides (top, right, bottom, left).
 type Insets struct {

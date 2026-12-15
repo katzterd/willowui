@@ -8,16 +8,16 @@ import (
 	"path/filepath"
 	"runtime"
 
-	"github.com/devthicket/willowui/internal/colorutil"
-	"github.com/devthicket/willowui/internal/core"
-	"github.com/devthicket/willowui/internal/dev"
-	"github.com/devthicket/willowui/internal/markup"
-	"github.com/devthicket/willowui/internal/reactive"
-	"github.com/devthicket/willowui/internal/render"
-	"github.com/devthicket/willowui/internal/sg"
-	"github.com/devthicket/willowui/internal/template"
-	"github.com/devthicket/willowui/internal/theme"
-	"github.com/devthicket/willowui/internal/widget"
+	"github.com/katzterd/willowui/internal/colorutil"
+	"github.com/katzterd/willowui/internal/core"
+	"github.com/katzterd/willowui/internal/dev"
+	"github.com/katzterd/willowui/internal/markup"
+	"github.com/katzterd/willowui/internal/reactive"
+	"github.com/katzterd/willowui/internal/render"
+	"github.com/katzterd/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/template"
+	"github.com/katzterd/willowui/internal/theme"
+	"github.com/katzterd/willowui/internal/widget"
 )
 
 // =============================================================================

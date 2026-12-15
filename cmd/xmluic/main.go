@@ -15,7 +15,7 @@ import (
 	"os"
 	"path/filepath"
 
-	ui "github.com/devthicket/willowui"
+	ui "github.com/katzterd/willowui"
 )
 
 func main() {

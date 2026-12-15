@@ -3,10 +3,10 @@ package widget
 import (
 	"strings"
 
-	"github.com/devthicket/willowui/internal/core"
-	"github.com/devthicket/willowui/internal/engine"
-	"github.com/devthicket/willowui/internal/sg"
-	"github.com/devthicket/willowui/internal/theme"
+	"github.com/katzterd/willowui/internal/core"
+	"github.com/katzterd/willowui/internal/engine"
+	"github.com/katzterd/willowui/internal/sg"
+	"github.com/katzterd/willowui/internal/theme"
 )
 
 // tagEntry holds a single tag and its label text within a TagBar.
