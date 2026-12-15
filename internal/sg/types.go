@@ -1,6 +1,6 @@
 package sg
 
-import "github.com/devthicket/willow"
+import "github.com/katzterd/willow"
 
 type Color = willow.Color
 type Vec2 = willow.Vec2

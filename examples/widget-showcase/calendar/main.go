@@ -4,8 +4,8 @@ import (
 	"log"
 	"time"
 
-	"github.com/devthicket/willow"
 	ui "github.com/devthicket/willowui"
+	"github.com/katzterd/willow"
 )
 
 const (

@@ -3,9 +3,9 @@ package integration
 import (
 	"testing"
 
-	"github.com/devthicket/willow"
 	ui "github.com/devthicket/willowui"
 	"github.com/devthicket/willowui/internal/reactive"
+	"github.com/katzterd/willow"
 )
 
 // flushAndUpdate flushes the reactive scheduler (runs pending watch callbacks)

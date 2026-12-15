@@ -1,6 +1,6 @@
 package sg
 
-import "github.com/devthicket/willow"
+import "github.com/katzterd/willow"
 
 type Scene = willow.Scene
 

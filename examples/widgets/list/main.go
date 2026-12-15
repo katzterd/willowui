@@ -7,8 +7,8 @@ package main
 import (
 	"fmt"
 
-	"github.com/devthicket/willow"
 	ui "github.com/devthicket/willowui"
+	"github.com/katzterd/willow"
 )
 
 const (

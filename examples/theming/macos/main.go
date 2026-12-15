@@ -12,9 +12,9 @@ import (
 	"math"
 	"os"
 
-	"github.com/devthicket/willow"
-	"github.com/hajimehoshi/ebiten/v2"
 	ui "github.com/devthicket/willowui"
+	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow"
 )
 
 const (

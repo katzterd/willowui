@@ -10,10 +10,10 @@ import (
 	"testing"
 	"testing/fstest"
 
-	"github.com/devthicket/willow"
 	ui "github.com/devthicket/willowui"
 	"github.com/devthicket/willowui/internal/core"
 	interntheme "github.com/devthicket/willowui/internal/theme"
+	"github.com/katzterd/willow"
 )
 
 // ---------------------------------------------------------------------------

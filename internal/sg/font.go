@@ -1,6 +1,6 @@
 package sg
 
-import "github.com/devthicket/willow"
+import "github.com/katzterd/willow"
 
 type FontFamily = willow.FontFamily
 type FontFamilyConfig = willow.FontFamilyConfig
